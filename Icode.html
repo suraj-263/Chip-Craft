@@ -249,18 +249,18 @@
                     <i class="far fa-copy"></i> Copy Code
                 </button>
                 <pre id="code-1"><code>
-<span>
+<p>
 // ESP32 Google Assistant + Alexa + Manual Home Automation with Sinric Pro
 
-#include "Arduino.h"     //please replace the '' '' to <> before and after of "Arduino.h" and install the library
+#include &ltArduino.h&gt;     //please replace the '' '' to <> before and after of "Arduino.h" and install the library
 
-#include "WiFi.h"       //please replace the '' '' to <> before and after of "Wifi.h" and install the library
+#include &ltWiFi.h&gt;       //please replace the '' '' to <> before and after of "Wifi.h" and install the library
 
-#include "SinricPro.h"                        //Install SinricPro Library
+#include &ltSinricPro.h&gt;                        //Install SinricPro Library
 
-#include "SinricProSwitch.h"
+#include &ltSinricProSwitch.h&gt;
 
-#include "map"          //please replace the '' '' to <> before and after of "map" and install the library
+#include &ltmap&gt          //please replace the '' '' to <> before and after of "map" and install the library
 
 // Uncomment the following line to enable serial debug output
 
@@ -324,7 +324,7 @@ typedef struct {      // struct for the std::map below
 
 } deviceConfig_t;
 
-std::map"String, deviceConfig_t" devices = {     //please replace the '' '' to <> before and after of "String, deviceConfig_t" and install the library
+std::map &ltString, deviceConfig_t&gt devices = {     //please replace the '' '' to <> before and after of "String, deviceConfig_t" and install the library
 
     //{deviceId, {relayPIN,  flipSwitchPIN}}
 
@@ -346,7 +346,7 @@ typedef struct {      // struct for the std::map below
 
 } flipSwitchConfig_t;
 
-std::map"int, flipSwitchConfig_t" flipSwitches;   //please replace the '' '' to <> before and after of "int, flipSwitchConfig_t" and install the library 
+std::map &ltint, flipSwitchConfig_t&gt flipSwitches;   //please replace the '' '' to <> before and after of "int, flipSwitchConfig_t" and install the library 
                                                   // this map is used to map flipSwitch PINs to deviceId and handling debounce and last flipSwitch state checks
                                                   // it will be setup in "setupFlipSwitches" function, using informations from devices map
 
@@ -528,7 +528,7 @@ void loop()
 
   handleFlipSwitches();
 }
-}</span>
+</p>
 </code></pre>
             </div>
         </section>
