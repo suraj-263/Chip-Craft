@@ -414,7 +414,7 @@ void displayDigit(int num) {
 
 // Pin definitions
 
-#define RAIN_SENSOR_PIN 2 // Digital output from rain sensor
+#define RAIN_SENSOR_PIN 2    // Digital output from rain sensor
 
 #define LED_PIN 13        // LED pin
 
@@ -491,7 +491,7 @@ void setup() {
 
 void loop() {
 
-  sensorValue = analogRead(sensorPin); // Read analog value from sensor
+  sensorValue = analogRead(sensorPin);   // Read analog value from sensor
 
   Serial.print("Soil Moisture: ");
 
@@ -679,11 +679,11 @@ void loop() {
                 </button>
                 <pre id="code-7"><code>
 <span>
-#include &ltWire.h&gt;               //Install the library
+#include &ltWire.h&gt;                 //Install the library
 
-#include &ltAdafruit_GFX.h&gt;       // install the library
+#include &ltAdafruit_GFX.h&gt;        // install the library
 
-#include &ltAdafruit_SSD1306.h&gt;  // install the library
+#include &ltAdafruit_SSD1306.h&gt;   // install the library
 
 // OLED display width and height, in pixels
 
